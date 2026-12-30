@@ -1,0 +1,322 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+
+.hero {
+    width: 100%;
+    height: 750px;
+    background-image: url("Rectangle 45.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #5A3825;
+}
+
+
+.navbar {
+    width: 90%;
+    height: 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 25px;
+    margin: 0 auto;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo img {
+    width: 45px;
+    height: 45px;
+    object-fit: contain;
+}
+
+.logo span {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.navbar nav {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-right: 100px;
+}
+
+.navbar nav a {
+    color:#5A3825;
+    text-decoration: none;
+    font-size: 24px;
+}
+
+.navbar nav a:hover {
+    color: #d65a32;
+}
+
+
+.hero-content {
+    padding: 65px 60px;
+}
+
+.hero-content p {
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.hero-content h1 {
+    font-family: Georgia, serif;
+    font-size: 48px;
+    font-style: italic;
+    line-height: 1.2;
+    margin-bottom: 30px;
+}
+
+.hero-buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.hero-buttons button {
+    background-color: #A65F3B;
+    color: white;
+    border: none;
+    padding: 14px 28px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.hero-buttons a {
+    color: #5A3825;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+
+
+
+.best-sellers {
+    width: 100%;
+    padding: 65px 40px;
+    background-color: tan;
+}
+
+.best-sellers h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #5A3825;
+    margin-bottom: 12px;
+}
+
+.best-subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #76513D;
+    margin-bottom: 40px;
+}
+
+.best-container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.best-card {
+    width: 33.33%;
+    padding: 20px;
+    background-color: #FFF9F2;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.best-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 15px;
+}
+
+.best-card h3 {
+    font-family: Georgia, serif;
+    font-size: 23px;
+    color: #5A3825;
+    margin-bottom: 12px;
+}
+
+.best-card p {
+    font-size: 15px;
+    color: #76513D;
+    margin-bottom: 15px;
+}
+
+.best-card h4 {
+    font-size: 22px;
+    color: #A65F3B;
+    margin-bottom: 18px;
+}
+
+.best-card button {
+    background-color: #A65F3B;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+
+.offers {
+    width: 100%;
+    padding: 65px 40px;
+    background-color: tan;
+}
+
+.offers h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #5A3825;
+    margin-bottom: 12px;
+}
+
+.offer-subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #70452F;
+    margin-bottom: 40px;
+}
+
+.offer-container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.offer-card {
+    width: 33.33%;
+    padding: 35px 20px;
+    background-color: #FFF9F2;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.offer-card h3 {
+    font-family: Georgia, serif;
+    font-size: 25px;
+    color: #5A3825;
+    margin-bottom: 15px;
+}
+
+.offer-card p {
+    font-size: 16px;
+    color: #76513D;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.offer-card button {
+    background-color: #A65F3B;
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    cursor: pointer;
+}
+
+
+
+
+.reviews {
+    width: 100%;
+    padding: 65px 40px;
+    background-color: tan;
+}
+
+.reviews h2 {
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #5A3825;
+    margin-bottom: 12px;
+}
+
+.review-subtitle {
+    text-align: center;
+    font-size: 18px;
+    color: #76513D;
+    margin-bottom: 40px;
+}
+
+.review-container {
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.review-card {
+    width: 33.33%;
+    padding: 35px 25px;
+    background-color:#FFF9F2;
+    text-align: center;
+    border-radius: 12px;
+}
+
+.review-card h3 {
+    font-family: Georgia, serif;
+    font-size: 24px;
+    color: #5A3825;
+    margin-bottom: 12px;
+}
+
+.stars {
+    color: #5A3825;
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+.review-card p {
+    font-size: 16px;
+    color: #76513D;
+    line-height: 1.7;
+}
+
+.contact{ width: 100%;
+    padding: 65px 40px;
+    background-color: tan;
+
+}
+
+
+.contact h1,h2,h3
+{text-align: center;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #5A3825;
+    margin-bottom: 12px;
+}
+
+
+ .contact-info p{
+    font-size: 20px;
+    text-align: center;
+    font-family: Georgia, serif;
+    font-size: 38px;
+    color: #FFF9F2;
+    margin-bottom: 12px;
+ }
